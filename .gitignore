@@ -4,6 +4,7 @@ node_modules
 out
 dist
 *.tgz
+data/profiles.json
 
 # dotenv environment variable files
 .env
